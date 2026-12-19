@@ -1,0 +1,17 @@
+{
+  "source_listings": "D:\\NED\\Assignment 2\\data\\raw\\listings_raw.csv",
+  "source_areas": "D:\\NED\\Assignment 2\\data\\raw\\areas.csv",
+  "rows_read": 23,
+  "duplicate_listing_rows_removed": 1,
+  "nonpositive_or_missing_price_rows_removed": 1,
+  "price_outliers_removed": 1,
+  "price_outlier_rule": "price_crore > Q3 + 1.5 * IQR",
+  "price_q1_crore": 2.4,
+  "price_q3_crore": 5.9,
+  "price_iqr_crore": 3.5,
+  "upper_outlier_fence_crore": 11.15,
+  "clean_listings_saved": 20,
+  "areas_saved": 6,
+  "missing_year_built_retained": 4,
+  "unmapped_area_spellings": []
+}
